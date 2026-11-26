@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Tomy George 👋
 
-<!--
-**TomyGeorgeQA/TomyGeorgeQA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Tester | Manual Testing | QA
+📍 Worcester, UK
 
-Here are some ideas to get you started:
+I'm a software tester with experience since 2017, testing banking, insurance, payment gateway, event management, healthcare and government websites. I'm returning to a full-time QA role and building my skills in API testing and test automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I do
+- Test planning, test case design and execution
+- Bug reporting and defect tracking
+- Functional, regression and UAT testing
+- Freelance testing on Upwork (5-star client ratings) and beta testing
+
+## Currently working on
+- 🎓 ISTQB Certified Tester Foundation Level (in progress)
+- 🔧 API testing with Postman
+- 🤖 Learning test automation
+
+## Projects
+- Test documentation samples (coming soon)
+- Postman API collection (coming soon)
+- Automation example (coming soon)
+
+## Education
+- MCA (2017) and BSc Computer Science (2013), Mahatma Gandhi University, India
+
