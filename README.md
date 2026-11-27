@@ -17,9 +17,13 @@ I'm a software tester with experience since 2017, testing banking, insurance, pa
 - 🤖 Learning test automation
 
 ## Projects
-- Test documentation samples (coming soon)
-- Postman API collection (coming soon)
-- Automation example (coming soon)
+- Insurance
+- Banking and Financial Services
+- Event Management
+- Government Portals
+- Software Products
+- Mobile Applications
+- Payment Gateway Systems.
 
 ## Education
 - MCA (2017) and BSc Computer Science (2013), Mahatma Gandhi University, India
